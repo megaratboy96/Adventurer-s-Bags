@@ -1,6 +1,6 @@
 # Adventurer's Bags
 
-Carry a pocket base in a wearable bag. Visit the Bag Maker in **Adventurer's Bags Village** to buy your first bag, choose starter rooms, and expand your storage as you explore.
+Carry a pocket base in a wearable bag. Visit the Bag Maker in **Adventurer's Bags Village** to buy your first bag, choose starter rooms, and expand your storage as you explore. This mod was written using Codex and does contain AI generated content.
 
 ## What you can do
 
