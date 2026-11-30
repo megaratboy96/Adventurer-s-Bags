@@ -1,0 +1,6 @@
+{
+  "structures": [
+    { "structure": "adventurersbag:adventurers_bags_village", "weight": 1 }
+  ],
+  "placement": { "type": "adventurersbag:adventurers_bags_village" }
+}

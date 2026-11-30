@@ -1,0 +1,14 @@
+{
+  "name": "Village Bedroom",
+  "structure": "village_rooms:rooms/bedroom",
+  "icon": "minecraft:red_bed",
+  "price": {
+    "item": "minecraft:emerald",
+    "count": 20
+  },
+  "role": "bedroom",
+  "starter": true,
+  "floor_layer": 0,
+  "required_mods": [],
+  "description": "Example pack room: replace the included NBT with your own 16x16 design."
+}

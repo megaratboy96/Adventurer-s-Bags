@@ -1,0 +1,14 @@
+{
+  "name": "Wayfarer\u2019s Bedchamber",
+  "structure": "adventurers_lodge:rooms/bedroom",
+  "icon": "minecraft:red_bed",
+  "price": {
+    "item": "minecraft:emerald",
+    "count": 10
+  },
+  "role": "bedroom",
+  "starter": true,
+  "floor_layer": 0,
+  "required_mods": [],
+  "description": "Cozy medieval lodge: timber beams, pale plaster, lanterns and four connected entrances."
+}

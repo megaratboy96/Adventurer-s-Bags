@@ -1,0 +1,7 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "adventurersbag:item/adventurers_bag_dye_layer_neutral",
+    "layer1": "adventurersbag:item/adventurers_bag_hardware"
+  }
+}

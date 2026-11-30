@@ -1,0 +1,54 @@
+[
+  {
+    "name": "Wayfarer\u2019s Bedchamber",
+    "size": [
+      16,
+      8,
+      16
+    ],
+    "floor_layer": 0,
+    "non_air_blocks": 1040,
+    "palette_entries": 27,
+    "entities": 0,
+    "sha256": "0a0522606ef199b18a6de8836a7aabb9a8ce91ed590ce2cf9b4d85f3d5a057d5"
+  },
+  {
+    "name": "Guild Treasury",
+    "size": [
+      16,
+      8,
+      16
+    ],
+    "floor_layer": 0,
+    "non_air_blocks": 1002,
+    "palette_entries": 25,
+    "entities": 2,
+    "sha256": "ae9a23a2276391b4fbb47d99e2112fcb4f2fb6453c59a60a19a0509e695781f2"
+  },
+  {
+    "name": "Artisan\u2019s Workshop",
+    "size": [
+      16,
+      8,
+      16
+    ],
+    "floor_layer": 0,
+    "non_air_blocks": 1025,
+    "palette_entries": 34,
+    "entities": 0,
+    "sha256": "3ad274193f336be78ea14f1fd7b13d7fb093582d6434057d0e268cc26ead7f3f"
+  },
+  {
+    "name": "Hearth Hall",
+    "size": [
+      16,
+      8,
+      16
+    ],
+    "floor_layer": 0,
+    "non_air_blocks": 1018,
+    "palette_entries": 31,
+    "entities": 0,
+    "sha256": "c5f6347f2157c7c9e196bce1af69cfaf1c6c11e7599504a1c06260a2040b055d"
+  }
+]

@@ -1,0 +1,22 @@
+{
+  "required": true,
+  "plugin": "com.adventurersbag.mixin.OptionalIntegrationMixins",
+  "package": "com.adventurersbag.mixin",
+  "compatibilityLevel": "JAVA_21",
+  "mixins": [
+    "FluidPlacementMixin",
+    "BucketPlacementMixin",
+    "BagPortalCreationMixin",
+    "BagPortalSpawningMixin",
+    "VillagerFarmingMixin",
+    "VillagerDoorMixin",
+    "KillCommandMixin",
+    "MekanismTransporterMixin",
+    "VillageDecorationMixin",
+    "VillageDecorationWriteMixin",
+    "VillageStructureReservationMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

@@ -1,0 +1,14 @@
+{
+  "name": "Guild Treasury",
+  "structure": "adventurers_lodge:rooms/treasure",
+  "icon": "minecraft:chest",
+  "price": {
+    "item": "minecraft:emerald",
+    "count": 10
+  },
+  "role": "treasure",
+  "starter": true,
+  "floor_layer": 0,
+  "required_mods": [],
+  "description": "Cozy medieval lodge: timber beams, pale plaster, lanterns and four connected entrances."
+}

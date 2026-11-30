@@ -1,0 +1,6 @@
+{
+  "parent": "adventurersbag:item/adventurers_bag_open",
+  "textures": {
+    "layer0": "adventurersbag:item/adventurers_bag_open_dye_layer_neutral"
+  }
+}

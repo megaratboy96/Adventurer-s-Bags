@@ -1,0 +1,14 @@
+{
+  "name": "Artisan\u2019s Workshop",
+  "structure": "adventurers_lodge:rooms/workshop",
+  "icon": "minecraft:crafting_table",
+  "price": {
+    "item": "minecraft:emerald",
+    "count": 10
+  },
+  "role": "workshop",
+  "starter": true,
+  "floor_layer": 0,
+  "required_mods": [],
+  "description": "Cozy medieval lodge: timber beams, pale plaster, lanterns and four connected entrances."
+}

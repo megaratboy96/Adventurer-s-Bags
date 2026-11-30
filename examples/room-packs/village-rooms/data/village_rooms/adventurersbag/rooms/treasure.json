@@ -1,0 +1,14 @@
+{
+  "name": "Village Treasure Room",
+  "structure": "village_rooms:rooms/treasure",
+  "icon": "minecraft:chest",
+  "price": {
+    "item": "minecraft:gold_ingot",
+    "count": 12
+  },
+  "role": "treasure",
+  "starter": true,
+  "floor_layer": 0,
+  "required_mods": [],
+  "description": "Example pack room: replace the included NBT with your own 16x16 design."
+}

@@ -1,0 +1,21 @@
+{
+  "entity.adventurersbag.bag_maker": "Bag Maker",
+  "entity.adventurersbag.placed_bag": "Adventurer's Bag",
+  "mod.adventurersbag.name": "Adventurer's Bags",
+  "curios.identifier.shoulder": "Shoulder",
+  "item.adventurersbag.adventurers_bag": "Adventurer's Bag",
+  "item.adventurersbag.adventurers_bag.creative_setup": "Use in Creative to choose your starter rooms",
+  "block.adventurersbag.bag": "Adventurer's Bag",
+  "item.adventurersbag.bag_maker_spawn_egg": "Bag Maker Spawn Egg",
+  "item.adventurersbag.bag_maker_bed": "Bag Maker's Bed",
+  "item.adventurersbag.the_gray_land": "The Gray Land",
+  "item.adventurersbag.the_wall": "The Wall",
+  "block.adventurersbag.bag_maker_bed": "Bag Maker's Bed",
+  "block.adventurersbag.the_gray_land": "The Gray Land",
+  "block.adventurersbag.the_wall": "The Wall",
+  "key.adventurersbag.shoulder_slot": "Show shoulder slot",
+  "key.adventurersbag.move_pile": "Move Structure to Treasure Room",
+  "key.adventurersbag.enter_bag": "Enter / Leave Bag",
+  "key.adventurersbag.open_shoulder_bag": "Open Bag",
+  "key.categories.adventurersbag": "Adventurer's Bags"
+}

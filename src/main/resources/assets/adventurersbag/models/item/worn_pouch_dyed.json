@@ -1,0 +1,6 @@
+{
+  "parent": "adventurersbag:item/worn_pouch",
+  "textures": {
+    "layer0": "adventurersbag:item/worn_pouch_dye_layer_neutral"
+  }
+}

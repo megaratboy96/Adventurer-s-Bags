@@ -1,0 +1,1035 @@
+{
+  "textures": {
+    "leather": "adventurersbag:item/placed_bag_leather",
+    "particle": "#leather",
+    "iron": "minecraft:block/iron_block",
+    "dye_layer": "adventurersbag:item/placed_bag_leather_dye_layer",
+    "hardware": "adventurersbag:item/placed_bag_leather_hardware"
+  },
+  "elements": [
+    {
+      "name": "Continuous front",
+      "from": [
+        3.9,
+        1.25,
+        6.43
+      ],
+      "to": [
+        12.1,
+        10.5,
+        6.43
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0.0,
+            0.0,
+            5.5,
+            12.5
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "Pouch body",
+      "from": [
+        4.28,
+        1.6099999999999999,
+        6.44
+      ],
+      "to": [
+        11.72,
+        10.08,
+        9.38
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.5,
+            12.5
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.5,
+            12.5
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            9.0,
+            0.0,
+            14.0,
+            12.5
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            0.0,
+            13.0,
+            5.5,
+            16.0
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            0.0,
+            13.0,
+            5.5,
+            16.0
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "Flap folded over the crown",
+      "from": [
+        4.24,
+        10.08,
+        6.46
+      ],
+      "to": [
+        11.76,
+        10.31,
+        8.82
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.5,
+            12.5
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.5,
+            12.5
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            0.0,
+            13.0,
+            5.5,
+            16.0
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            0.0,
+            13.0,
+            5.5,
+            16.0
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "Right strap fitting",
+      "from": [
+        3.66,
+        7.73,
+        6.79
+      ],
+      "to": [
+        4.25,
+        8.469999999999999,
+        7.55
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.75,
+            13.0,
+            9.0,
+            16.0
+          ],
+          "texture": "#leather"
+        },
+        "east": {
+          "uv": [
+            7.75,
+            13.0,
+            9.0,
+            16.0
+          ],
+          "texture": "#leather"
+        },
+        "south": {
+          "uv": [
+            7.75,
+            13.0,
+            9.0,
+            16.0
+          ],
+          "texture": "#leather"
+        },
+        "west": {
+          "uv": [
+            7.75,
+            13.0,
+            9.0,
+            16.0
+          ],
+          "texture": "#leather"
+        },
+        "up": {
+          "uv": [
+            7.75,
+            13.0,
+            9.0,
+            16.0
+          ],
+          "texture": "#leather"
+        },
+        "down": {
+          "uv": [
+            7.75,
+            13.0,
+            9.0,
+            16.0
+          ],
+          "texture": "#leather"
+        }
+      }
+    },
+    {
+      "name": "Left strap fitting",
+      "from": [
+        11.75,
+        7.73,
+        7.27
+      ],
+      "to": [
+        12.23,
+        8.469999999999999,
+        8.02
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            7.75,
+            13.0,
+            9.0,
+            16.0
+          ],
+          "texture": "#leather"
+        },
+        "east": {
+          "uv": [
+            7.75,
+            13.0,
+            9.0,
+            16.0
+          ],
+          "texture": "#leather"
+        },
+        "south": {
+          "uv": [
+            7.75,
+            13.0,
+            9.0,
+            16.0
+          ],
+          "texture": "#leather"
+        },
+        "west": {
+          "uv": [
+            7.75,
+            13.0,
+            9.0,
+            16.0
+          ],
+          "texture": "#leather"
+        },
+        "up": {
+          "uv": [
+            7.75,
+            13.0,
+            9.0,
+            16.0
+          ],
+          "texture": "#leather"
+        },
+        "down": {
+          "uv": [
+            7.75,
+            13.0,
+            9.0,
+            16.0
+          ],
+          "texture": "#leather"
+        }
+      }
+    },
+    {
+      "name": "Left strap",
+      "from": [
+        3.7699999999999996,
+        8,
+        7.18
+      ],
+      "to": [
+        4.27,
+        13.66,
+        7.57
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        }
+      },
+      "rotation": {
+        "origin": [
+          4.02,
+          8,
+          7.38
+        ],
+        "axis": "z",
+        "angle": -45
+      }
+    },
+    {
+      "name": "Right strap",
+      "from": [
+        11.73,
+        8,
+        7.18
+      ],
+      "to": [
+        12.23,
+        13.66,
+        7.57
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        }
+      },
+      "rotation": {
+        "origin": [
+          11.98,
+          8,
+          7.38
+        ],
+        "axis": "z",
+        "angle": 45
+      }
+    },
+    {
+      "name": "Strap over the nail",
+      "from": [
+        7.63,
+        11.8,
+        7.16
+      ],
+      "to": [
+        8.37,
+        12.15,
+        7.61
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        },
+        "south": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        },
+        "east": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        },
+        "west": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        },
+        "up": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        },
+        "down": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#dye_layer",
+          "tintindex": 0
+        }
+      }
+    },
+    {
+      "name": "Nail shaft",
+      "from": [
+        7.86,
+        11.74,
+        7.34
+      ],
+      "to": [
+        8.14,
+        12.02,
+        10.05
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            5,
+            8,
+            8
+          ],
+          "texture": "#iron"
+        },
+        "south": {
+          "uv": [
+            5,
+            5,
+            8,
+            8
+          ],
+          "texture": "#iron"
+        },
+        "east": {
+          "uv": [
+            5,
+            5,
+            8,
+            8
+          ],
+          "texture": "#iron"
+        },
+        "west": {
+          "uv": [
+            5,
+            5,
+            8,
+            8
+          ],
+          "texture": "#iron"
+        },
+        "up": {
+          "uv": [
+            5,
+            5,
+            8,
+            8
+          ],
+          "texture": "#iron"
+        },
+        "down": {
+          "uv": [
+            5,
+            5,
+            8,
+            8
+          ],
+          "texture": "#iron"
+        }
+      }
+    },
+    {
+      "name": "Nail head",
+      "from": [
+        7.7,
+        11.58,
+        7.07
+      ],
+      "to": [
+        8.3,
+        12.18,
+        7.34
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            5,
+            5,
+            8,
+            8
+          ],
+          "texture": "#iron"
+        },
+        "south": {
+          "uv": [
+            5,
+            5,
+            8,
+            8
+          ],
+          "texture": "#iron"
+        },
+        "east": {
+          "uv": [
+            5,
+            5,
+            8,
+            8
+          ],
+          "texture": "#iron"
+        },
+        "west": {
+          "uv": [
+            5,
+            5,
+            8,
+            8
+          ],
+          "texture": "#iron"
+        },
+        "up": {
+          "uv": [
+            5,
+            5,
+            8,
+            8
+          ],
+          "texture": "#iron"
+        },
+        "down": {
+          "uv": [
+            5,
+            5,
+            8,
+            8
+          ],
+          "texture": "#iron"
+        }
+      }
+    },
+    {
+      "name": "Continuous front hardware",
+      "from": [
+        3.9,
+        1.25,
+        6.43
+      ],
+      "to": [
+        12.1,
+        10.5,
+        6.43
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            0.0,
+            0.0,
+            5.5,
+            12.5
+          ],
+          "texture": "#hardware"
+        }
+      }
+    },
+    {
+      "name": "Pouch body hardware",
+      "from": [
+        4.28,
+        1.6099999999999999,
+        6.44
+      ],
+      "to": [
+        11.72,
+        10.08,
+        9.38
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.5,
+            12.5
+          ],
+          "texture": "#hardware"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.5,
+            12.5
+          ],
+          "texture": "#hardware"
+        },
+        "south": {
+          "uv": [
+            9.0,
+            0.0,
+            14.0,
+            12.5
+          ],
+          "texture": "#hardware"
+        },
+        "up": {
+          "uv": [
+            0.0,
+            13.0,
+            5.5,
+            16.0
+          ],
+          "texture": "#hardware"
+        },
+        "down": {
+          "uv": [
+            0.0,
+            13.0,
+            5.5,
+            16.0
+          ],
+          "texture": "#hardware"
+        }
+      }
+    },
+    {
+      "name": "Flap folded over the crown hardware",
+      "from": [
+        4.24,
+        10.08,
+        6.46
+      ],
+      "to": [
+        11.76,
+        10.31,
+        8.82
+      ],
+      "faces": {
+        "east": {
+          "uv": [
+            6.0,
+            0.0,
+            8.5,
+            12.5
+          ],
+          "texture": "#hardware"
+        },
+        "west": {
+          "uv": [
+            6.0,
+            0.0,
+            8.5,
+            12.5
+          ],
+          "texture": "#hardware"
+        },
+        "south": {
+          "uv": [
+            0.0,
+            13.0,
+            5.5,
+            16.0
+          ],
+          "texture": "#hardware"
+        },
+        "up": {
+          "uv": [
+            0.0,
+            13.0,
+            5.5,
+            16.0
+          ],
+          "texture": "#hardware"
+        }
+      }
+    },
+    {
+      "name": "Left strap hardware",
+      "from": [
+        3.7699999999999996,
+        8,
+        7.18
+      ],
+      "to": [
+        4.27,
+        13.66,
+        7.57
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#hardware"
+        },
+        "south": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#hardware"
+        },
+        "east": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#hardware"
+        },
+        "west": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#hardware"
+        },
+        "up": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#hardware"
+        },
+        "down": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#hardware"
+        }
+      },
+      "rotation": {
+        "origin": [
+          4.02,
+          8,
+          7.38
+        ],
+        "axis": "z",
+        "angle": -45
+      }
+    },
+    {
+      "name": "Right strap hardware",
+      "from": [
+        11.73,
+        8,
+        7.18
+      ],
+      "to": [
+        12.23,
+        13.66,
+        7.57
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#hardware"
+        },
+        "south": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#hardware"
+        },
+        "east": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#hardware"
+        },
+        "west": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#hardware"
+        },
+        "up": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#hardware"
+        },
+        "down": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#hardware"
+        }
+      },
+      "rotation": {
+        "origin": [
+          11.98,
+          8,
+          7.38
+        ],
+        "axis": "z",
+        "angle": 45
+      }
+    },
+    {
+      "name": "Strap over the nail hardware",
+      "from": [
+        7.63,
+        11.8,
+        7.16
+      ],
+      "to": [
+        8.37,
+        12.15,
+        7.61
+      ],
+      "faces": {
+        "north": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#hardware"
+        },
+        "south": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#hardware"
+        },
+        "east": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#hardware"
+        },
+        "west": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#hardware"
+        },
+        "up": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#hardware"
+        },
+        "down": {
+          "uv": [
+            6,
+            13,
+            7.5,
+            16
+          ],
+          "texture": "#hardware"
+        }
+      }
+    }
+  ]
+}

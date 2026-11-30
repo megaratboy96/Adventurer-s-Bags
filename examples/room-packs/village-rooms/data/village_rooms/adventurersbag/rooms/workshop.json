@@ -1,0 +1,14 @@
+{
+  "name": "Village Workshop",
+  "structure": "village_rooms:rooms/workshop",
+  "icon": "minecraft:anvil",
+  "price": {
+    "item": "minecraft:iron_ingot",
+    "count": 24
+  },
+  "role": "workshop",
+  "starter": true,
+  "floor_layer": 1,
+  "required_mods": [],
+  "description": "Example pack room: replace the included NBT with your own 16x16 design."
+}

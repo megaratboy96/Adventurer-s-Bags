@@ -1,0 +1,14 @@
+{
+  "name": "Village Lounge",
+  "structure": "village_rooms:rooms/lounge",
+  "icon": "minecraft:oak_door",
+  "price": {
+    "item": "minecraft:emerald",
+    "count": 10
+  },
+  "role": "ordinary",
+  "starter": true,
+  "floor_layer": 0,
+  "required_mods": [],
+  "description": "Example pack room: replace the included NBT with your own 16x16 design."
+}

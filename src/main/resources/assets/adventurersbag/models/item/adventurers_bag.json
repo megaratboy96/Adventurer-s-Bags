@@ -1,0 +1,28 @@
+{
+  "parent": "minecraft:item/generated",
+  "textures": {
+    "layer0": "adventurersbag:item/adventurers_bag_dye_layer",
+    "layer1": "adventurersbag:item/adventurers_bag_hardware"
+  },
+  "overrides": [
+    {
+      "predicate": {
+        "adventurersbag:open": 1
+      },
+      "model": "adventurersbag:item/adventurers_bag_open"
+    },
+    {
+      "predicate": {
+        "adventurersbag:dyed": 1
+      },
+      "model": "adventurersbag:item/adventurers_bag_dyed"
+    },
+    {
+      "predicate": {
+        "adventurersbag:dyed": 1,
+        "adventurersbag:open": 1
+      },
+      "model": "adventurersbag:item/adventurers_bag_open_dyed"
+    }
+  ]
+}

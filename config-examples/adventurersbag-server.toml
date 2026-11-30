@@ -1,0 +1,88 @@
+# Copy into config/adventurersbag/.
+[repair]
+enabled = true
+# 100 ticks is approximately five seconds. Increase to slow repair.
+intervalTicks = 100
+percentPerPulse = 1
+# XP levels per successful repair pulse per carried/equipped owned bag. 0 = free.
+levelCost = 0
+
+[uncrafting]
+enabled = true
+# Exact registry IDs, for example ["minecraft:oak_planks"].
+excludedRecipes = []
+excludedItems = []
+
+[disenchanting]
+enabled = true
+requireBook = false
+
+[bags]
+maxPerPlayer = 5
+
+[transport]
+allowHostileMobs = true
+
+[storage]
+# Items per expanded storage slot. Range 1–2147483647.
+expandedLimit = 2147483647
+
+[templates]
+# Also reset trusted built-in Mekanism machines; player uploads are always reset.
+freshMekanism = true
+# Per-room maxima. Zero forbids the block; unlisted blocks have no count restriction.
+blockLimits = []
+
+[roomPacks]
+# Keep all original built-in rooms available by default.
+showBuiltinRooms = true
+# Catalog IDs to hide, such as ["adventurersbag:pool", "village_rooms:workshop"].
+disabledRooms = []
+# Per-room prices for built-in, custom, and datapack rooms.
+# Example: ["adventurers_lodge:base=minecraft:diamond,1", "adventurersbag:forge=minecraft:netherite_ingot,1"].
+# Quantities 0..64. Zero is free.
+priceOverrides = []
+
+[schematics]
+allowPlayerUploads = true
+allowEntities = true
+requireAdminApproval = false
+maxHeight = 64
+maxFileSizeMB = 4
+
+[backups]
+allowOwnerBackupExport = false
+
+[exitSafety]
+additionalBlockHazards = []
+
+[treasure]
+horizontalRange = 16
+verticalRange = 4
+cooldownTicks = 20
+allowTreasureTransfers = true
+allowStructureMoves = true
+
+[shop]
+roomCurrency = "minecraft:emerald"
+
+[shop.bag]
+item = "minecraft:nether_star"
+count = 1
+
+[shop.expandedStorage.primary]
+item = "minecraft:nether_star"
+count = 1
+
+[shop.expandedStorage.secondary]
+item = "minecraft:shulker_shell"
+count = 8
+
+[shop.rooms]
+base = 5
+custom = 10
+ae2 = 1
+mekanism_ore_processing = 1
+
+[village]
+secondLootChestChance = 25

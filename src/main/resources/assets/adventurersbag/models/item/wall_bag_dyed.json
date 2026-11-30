@@ -1,0 +1,6 @@
+{
+  "parent": "adventurersbag:item/wall_bag",
+  "textures": {
+    "dye_layer": "adventurersbag:item/placed_bag_leather_dye_layer_neutral"
+  }
+}

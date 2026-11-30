@@ -1,0 +1,14 @@
+{
+  "name": "Hearth Hall",
+  "structure": "adventurers_lodge:rooms/base",
+  "icon": "minecraft:lantern",
+  "price": {
+    "item": "minecraft:emerald",
+    "count": 5
+  },
+  "role": "base",
+  "starter": true,
+  "floor_layer": 0,
+  "required_mods": [],
+  "description": "Cozy medieval lodge: timber beams, pale plaster, lanterns and four connected entrances."
+}
