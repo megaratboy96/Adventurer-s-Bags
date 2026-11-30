@@ -1,0 +1,146 @@
+plugins {
+    id 'java-library'
+    id 'net.neoforged.moddev' version '2.0.148'
+    id 'idea'
+}
+
+def familyRelease = providers.gradleProperty('familyRelease').map { it.toBoolean() }.orElse(false)
+version = familyRelease.get() ? '0.1.0' : mod_version
+group = mod_group_id
+
+repositories {
+    maven {
+        url = uri('https://cursemaven.com')
+        content { includeGroup('curse.maven') }
+    }
+    exclusiveContent {
+        forRepository {
+            maven {
+                name = "Modrinth"
+                url = "https://api.modrinth.com/maven"
+            }
+        }
+        filter {
+            includeGroup "maven.modrinth"
+        }
+    }
+}
+
+base {
+    archivesName = mod_id
+}
+
+// Mojang ships Java 21 to end users in 1.21.1, so mods should target Java 21.
+java.toolchain.languageVersion = JavaLanguageVersion.of(21)
+
+neoForge {
+    version = project.neo_version
+
+    parchment {
+        mappingsVersion = project.parchment_mappings_version
+        minecraftVersion = project.parchment_minecraft_version
+    }
+
+    runs {
+        client {
+            client()
+            jvmArguments.addAll("-Xms1024m", "-Xmx2048m")
+        }
+        server {
+            server()
+            programArgument '--nogui'
+        }
+        gameTestServer {
+            type = "gameTestServer"
+            gameDirectory = file("build/game-test-server")
+        }
+        configureEach {
+            systemProperty 'neoforge.enabledGameTestNamespaces', project.mod_id
+            logLevel = org.slf4j.event.Level.INFO
+        }
+    }
+
+    mods {
+            "${mod_id}" {
+            sourceSet(sourceSets.main)
+        }
+    }
+
+    unitTest {
+        enable()
+        testedMod = mods.adventurersbag
+    }
+}
+
+dependencies {
+    // Build-time versions only. The integrations stay optional for players.
+    if (providers.gradleProperty('localModDependencies').isPresent()) {
+        compileOnly files('run/mods/jei-1.21.1-neoforge-19.70.0.469.jar',
+                'run/mods/appliedenergistics2-19.2.18.jar')
+    } else {
+        compileOnly 'curse.maven:jei-238222:9393327' // JEI 19.70.0.469
+        compileOnly 'maven.modrinth:XxWD5pD3:KDnFUmMm' // AE2 19.2.18
+    }
+
+    implementation 'maven.modrinth:qbUzidyB:WJizUdAu' // Dynamic Dimensions
+    implementation 'maven.modrinth:ftdbN0KK:RNyYl9M3' // Bad Packets
+
+    testImplementation 'org.junit.jupiter:junit-jupiter:5.11.4'
+    testRuntimeOnly 'org.junit.platform:junit-platform-launcher:1.11.4'
+}
+
+// This block of code expands all declared replace properties in the specified resource targets.
+// A missing property will result in an error. Properties are expanded using ${} Groovy notation.
+var generateModMetadata = tasks.register("generateModMetadata", ProcessResources) {
+    var replaceProperties = [
+            minecraft_version      : minecraft_version,
+            minecraft_version_range: minecraft_version_range,
+            neo_version            : neo_version,
+            loader_version_range   : loader_version_range,
+            mod_id                 : mod_id,
+            mod_name               : mod_name,
+            mod_license            : mod_license,
+            mod_version            : project.version.toString(),
+    ]
+    inputs.properties replaceProperties
+    expand replaceProperties
+    from "src/main/templates"
+    into "build/generated/sources/modMetadata"
+}
+// Include the output of "generateModMetadata" as an input directory for the build
+// this works with both building through Gradle and the IDE.
+sourceSets.main.resources.srcDir generateModMetadata
+if (familyRelease.get()) {
+    sourceSets.main.resources.srcDir 'src/family/resources'
+}
+// To avoid having to run "generateModMetadata" manually, make it run on every project reload
+neoForge.ideSyncTask generateModMetadata
+
+tasks.named('jar', Jar).configure {
+    from('LICENSE', 'TEMPLATE_LICENSE.txt')
+    exclude('com/adventurersbag/**/*GameTest*.class')
+}
+
+tasks.withType(JavaCompile).configureEach {
+    options.encoding = 'UTF-8' // Use the UTF-8 charset for Java compilation
+}
+
+// IDEA no longer automatically downloads sources/javadoc jars for dependencies, so we need to explicitly enable the behavior.
+idea {
+    module {
+        downloadSources = true
+        downloadJavadoc = true
+    }
+}
+tasks.named('test', Test).configure {
+    useJUnitPlatform()
+}
+
+// Exercise the distributable example pack as a real ZIP in the test runtime.
+tasks.named('processTestResources', ProcessResources).configure {
+    from('examples/room-packs') {
+        include 'village-rooms.zip', 'adventurers-lodge.zip', 'adventurers-lodge-builtin-replacement.zip', 'adventurers-lodge-expansion.zip', 'adventurers-lodge-utility.zip'
+        include 'adventurers-lodge-me.zip'
+        into 'room-packs'
+    }
+}
